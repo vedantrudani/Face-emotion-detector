@@ -1,0 +1,16 @@
+
+env/
+venv/
+ENV/
+
+
+__pycache__/
+*.pyc
+
+
+model.h5
+model.keras
+
+
+.vscode/
+.idea/
